@@ -69,7 +69,7 @@ function DashboardPage() {
           <div className="flex gap-3">
             <Link to="/expenses" className="flex-1">
               <Button className="w-full gap-2" size="lg">
-                <Plus size={18} /> My Expenses
+                My Expenses
               </Button>
             </Link>
             <Link to="/friends" className="flex-1">
